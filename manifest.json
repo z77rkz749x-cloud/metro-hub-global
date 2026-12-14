@@ -1,17 +1,35 @@
 {
-  "generatedAt" : "2026-12-14T13:51:43Z",
+  "generatedAt" : "2026-12-14T13:56:38Z",
   "githubMirrorBaseURL" : "https:\/\/cdn.jsdelivr.net\/gh\/z77rkz749x-cloud\/metro-hub-global@main",
   "lastNotification" : {
-    "body" : "Репозиторий Магазина и глобальный Metro Hub инициализированы.",
-    "channel" : "all",
-    "createdAt" : "2026-12-14T13:19:35Z",
-    "id" : "seed-v1",
-    "packageName" : "manifest.json",
-    "title" : "Microsoft Store Technical Preview"
+    "body" : "Новый пакет verify-subfolder.zip получен и уже рассылается!",
+    "channel" : "beta",
+    "createdAt" : "2026-12-14T13:56:38Z",
+    "id" : "ota-101",
+    "packageName" : "verify-subfolder.zip",
+    "title" : "Metro Hub Beta"
   },
-  "manifestVersion" : 2,
+  "manifestVersion" : 3,
   "otaPackages" : [
+    {
+      "appTarget" : "launcher",
+      "buildNumber" : 101,
+      "changelog" : "Автоматически найден новый пакет verify-subfolder.zip и уже рассылается через Metro Hub Beta.",
+      "changelogTranslations" : {
 
+      },
+      "channel" : "beta",
+      "fileName" : "beta-launcher-macos-Auto-56598-verify-subfolder.zip",
+      "id" : "ota-beta-launcher-101",
+      "payloadRelPath" : "packages\/beta-launcher-macos-Auto-56598-verify-subfolder.zip",
+      "payloadURL" : "",
+      "platform" : "macos",
+      "publishedAt" : "2026-12-14T13:56:38Z",
+      "sha256" : "e37fc3422f7a4e43d910c26b5bb72a3b9c67a692c355cf9e12c03f360d29d367",
+      "sizeBytes" : 141,
+      "title" : "verify-subfolder",
+      "version" : "Auto-56598"
+    }
   ],
   "storeItems" : [
     {
