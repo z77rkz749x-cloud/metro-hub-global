@@ -1,0 +1,14 @@
+{
+  "title" : "MS Paint 3D",
+  "version" : "2026.1.0",
+  "entryView" : "Paint3DEditor",
+  "packageId" : "ms.paint3d",
+  "minLauncherEra" : "reader_v1",
+  "capabilities" : [
+    "3d_skin_editor",
+    "direct_model_paint",
+    "layers",
+    "stickers",
+    "lighting"
+  ]
+}
