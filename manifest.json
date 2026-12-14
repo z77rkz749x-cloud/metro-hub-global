@@ -1,1566 +1,1532 @@
 {
-  "generatedAt" : "2026-12-14T13:56:46Z",
-  "githubMirrorBaseURL" : "https:\/\/cdn.jsdelivr.net\/gh\/z77rkz749x-cloud\/metro-hub-global@main",
-  "lastNotification" : {
-    "body" : "Новый пакет verify-subfolder.zip получен и уже рассылается!",
-    "channel" : "beta",
-    "createdAt" : "2026-12-14T13:56:38Z",
-    "id" : "ota-101",
-    "packageName" : "verify-subfolder.zip",
-    "title" : "Metro Hub Beta"
+  "generatedAt": "2026-12-14T13:56:57Z",
+  "githubMirrorBaseURL": "https://cdn.jsdelivr.net/gh/z77rkz749x-cloud/metro-hub-global@main",
+  "lastNotification": {
+    "id": "seed-v1",
+    "title": "Microsoft Store Technical Preview",
+    "body": "Репозиторий Магазина и глобальный Metro Hub инициализированы.",
+    "channel": "all",
+    "packageName": "manifest.json",
+    "createdAt": "2026-12-14T13:19:35Z"
   },
-  "manifestVersion" : 3,
-  "otaPackages" : [
+  "manifestVersion": 3,
+  "otaPackages": [],
+  "storeItems": [
     {
-      "appTarget" : "launcher",
-      "buildNumber" : 101,
-      "changelog" : "Автоматически найден новый пакет verify-subfolder.zip и уже рассылается через Metro Hub Beta.",
-      "changelogTranslations" : {
-
-      },
-      "channel" : "beta",
-      "fileName" : "beta-launcher-macos-Auto-56598-verify-subfolder.zip",
-      "id" : "ota-beta-launcher-101",
-      "payloadRelPath" : "packages\/beta-launcher-macos-Auto-56598-verify-subfolder.zip",
-      "payloadURL" : "",
-      "platform" : "macos",
-      "publishedAt" : "2026-12-14T13:56:38Z",
-      "sha256" : "e37fc3422f7a4e43d910c26b5bb72a3b9c67a692c355cf9e12c03f360d29d367",
-      "sizeBytes" : 141,
-      "title" : "verify-subfolder",
-      "version" : "Auto-56598"
-    }
-  ],
-  "storeItems" : [
-    {
-      "accentHex" : "#0078D7",
-      "author" : "Microsoft \/ Studio 3D",
-      "channel" : "all",
-      "description" : "Создавай и редактируй скины Minecraft прямо на интерактивной 3D-модели персонажа: вращение камеры, кисти, стикеры, слои, заливка, импорт и мгновенное применение в Лаунчер. Работает как внешнее приложение Магазина даже на классическом Windows 8.1 Лаунчере (начиная с версии с Читателем) и в Windows 10 Beta.",
-      "downloadsCount" : 189400,
-      "featured" : true,
-      "fileName" : "ms-paint3d-app.metropkg",
-      "iconRelPath" : "assets\/win10_paint3d_large.png",
-      "iconURL" : "",
-      "id" : "app-ms-paint3d",
-      "kind" : "win81_app",
-      "minLauncherEra" : "reader_v1",
-      "packageID" : "ms.paint3d",
-      "payloadRelPath" : "packages\/ms-paint3d-app.metropkg",
-      "payloadURL" : "",
-      "rating" : 4.9,
-      "reviewCount" : 4280,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "Microsoft / Studio 3D",
+      "channel": "all",
+      "description": "Создавай и редактируй скины Minecraft прямо на интерактивной 3D-модели персонажа: вращение камеры, кисти, стикеры, слои, заливка, импорт и мгновенное применение в Лаунчер. Работает как внешнее приложение Магазина даже на классическом Windows 8.1 Лаунчере (начиная с версии с Читателем) и в Windows 10 Beta.",
+      "downloadsCount": 189400,
+      "featured": true,
+      "fileName": "ms-paint3d-app.metropkg",
+      "iconRelPath": "assets/win10_paint3d_large.png",
+      "iconURL": "",
+      "id": "app-ms-paint3d",
+      "kind": "win81_app",
+      "minLauncherEra": "reader_v1",
+      "packageID": "ms.paint3d",
+      "payloadRelPath": "packages/ms-paint3d-app.metropkg",
+      "payloadURL": "",
+      "rating": 4.9,
+      "reviewCount": 4280,
+      "reviews": [
         {
-          "author" : "Артём K.",
-          "body" : "Установил через Магазин прямо в обычный Windows 8.1 лаунчер — плитка сразу появилась на экране Пуск!",
-          "dateISO" : "2026-12-10",
-          "id" : "r-p3d-1",
-          "platformTag" : "Windows 8.1 & macOS",
-          "rating" : 5,
-          "title" : "Огонь, рисует прямо по голове и рукам"
+          "author": "Артём K.",
+          "body": "Установил через Магазин прямо в обычный Windows 8.1 лаунчер — плитка сразу появилась на экране Пуск!",
+          "dateISO": "2026-12-10",
+          "id": "r-p3d-1",
+          "platformTag": "Windows 8.1 & macOS",
+          "rating": 5,
+          "title": "Огонь, рисует прямо по голове и рукам"
         },
         {
-          "author" : "Elena_Dev",
-          "body" : "Наклейки, свет и плавное 3D вращение работают идеально, сразу видно стыки пикселей.",
-          "dateISO" : "2026-12-12",
-          "id" : "r-p3d-2",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Лучше чем 2D редакторы"
+          "author": "Elena_Dev",
+          "body": "Наклейки, свет и плавное 3D вращение работают идеально, сразу видно стыки пикселей.",
+          "dateISO": "2026-12-12",
+          "id": "r-p3d-2",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Лучше чем 2D редакторы"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win10_paint3d_wide.png",
-        "assets\/win10_paint3d_splash.png"
+      "screenshotRelPaths": [
+        "assets/win10_paint3d_wide.png",
+        "assets/win10_paint3d_splash.png"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "f0e188ddd3c449e3eb46f3843c95ef006cfce3357f503116f9ff3a7fd582383b",
-      "sizeBytes" : 271,
-      "summary" : "Полноценный 3D-редактор скинов Minecraft с рисованием прямо по объёмной модели",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "f0e188ddd3c449e3eb46f3843c95ef006cfce3357f503116f9ff3a7fd582383b",
+      "sizeBytes": 271,
+      "summary": "Полноценный 3D-редактор скинов Minecraft с рисованием прямо по объёмной модели",
+      "supportedGameVersions": [
         "1.21.4",
         "1.20.4",
         "1.19.4",
         "1.16.5",
         "1.12.2"
       ],
-      "title" : "MS Paint 3D",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+      "title": "MS Paint 3D",
+      "translations": {
+        "ar_sa": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "be_by" : {
-          "description" : "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
-          "summary" : "3D-редактор скинов и моделей Minecraft",
-          "title" : "MS Paint 3D"
+        "be_by": {
+          "description": "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
+          "summary": "3D-редактор скинов и моделей Minecraft",
+          "title": "MS Paint 3D"
         },
-        "bg_bg" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "bg_bg": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "cs_cz" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "cs_cz": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "da_dk" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "da_dk": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "de_de" : {
-          "description" : "Zeichne direkt auf dem 3D-Minecraft-Charaktermodell mit Ebenen, Stickern und direkter Übernahme.",
-          "summary" : "3D Minecraft Skin Studio",
-          "title" : "MS Paint 3D"
+        "de_de": {
+          "description": "Zeichne direkt auf dem 3D-Minecraft-Charaktermodell mit Ebenen, Stickern und direkter Übernahme.",
+          "summary": "3D Minecraft Skin Studio",
+          "title": "MS Paint 3D"
         },
-        "el_gr" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "el_gr": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "en_us" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "en_us": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "es_es" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "es_es": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "et_ee" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "et_ee": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "fi_fi" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "fi_fi": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "fr_fr" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "fr_fr": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "hr_hr" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "hr_hr": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "hu_hu" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "hu_hu": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "it_it" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "it_it": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "ja_jp" : {
-          "description" : "3D Minecraft キャラクターに直接ペイントして、回転・拡大やランチャーへの即時保存ができます。",
-          "summary" : "3D Minecraft スキン＆モデルスタジオ",
-          "title" : "MS Paint 3D"
+        "ja_jp": {
+          "description": "3D Minecraft キャラクターに直接ペイントして、回転・拡大やランチャーへの即時保存ができます。",
+          "summary": "3D Minecraft スキン＆モデルスタジオ",
+          "title": "MS Paint 3D"
         },
-        "kk_kz" : {
-          "description" : "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
-          "summary" : "3D-редактор скинов и моделей Minecraft",
-          "title" : "MS Paint 3D"
+        "kk_kz": {
+          "description": "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
+          "summary": "3D-редактор скинов и моделей Minecraft",
+          "title": "MS Paint 3D"
         },
-        "ko_kr" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "ko_kr": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "lt_lt" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "lt_lt": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "lv_lv" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "lv_lv": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "nl_nl" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "nl_nl": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "no_no" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "no_no": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "pl_pl" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "pl_pl": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "pt_br" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "pt_br": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "ro_ro" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "ro_ro": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "ru_ru" : {
-          "description" : "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
-          "summary" : "3D-редактор скинов и моделей Minecraft",
-          "title" : "MS Paint 3D"
+        "ru_ru": {
+          "description": "Рисуй прямо по 3D-модели персонажа, крути камеру, добавляй объёмные детали и сохраняй скин в Лаунчер.",
+          "summary": "3D-редактор скинов и моделей Minecraft",
+          "title": "MS Paint 3D"
         },
-        "sk_sk" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "sk_sk": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "sr_sp" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "sr_sp": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "sv_se" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "sv_se": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "tr_tr" : {
-          "description" : "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
-          "summary" : "Full 3D Minecraft skin & model studio",
-          "title" : "MS Paint 3D"
+        "tr_tr": {
+          "description": "Paint strokes directly on the interactive 3D Minecraft character model, rotate & zoom freely, and apply skins directly into the Launcher.",
+          "summary": "Full 3D Minecraft skin & model studio",
+          "title": "MS Paint 3D"
         },
-        "uk_ua" : {
-          "description" : "Малюй безпосередньо на 3D-моделі персонажа, обертай камеру та миттєво застосовуй скін у Лаунчері.",
-          "summary" : "3D-редактор скінів і моделей Minecraft",
-          "title" : "MS Paint 3D"
+        "uk_ua": {
+          "description": "Малюй безпосередньо на 3D-моделі персонажа, обертай камеру та миттєво застосовуй скін у Лаунчері.",
+          "summary": "3D-редактор скінів і моделей Minecraft",
+          "title": "MS Paint 3D"
         },
-        "zh_cn" : {
-          "description" : "直接在交互式 3D Minecraft 角色模型上绘制皮肤，支持自由旋转缩放、贴纸与一键应用到启动器。",
-          "summary" : "Minecraft 3D 皮肤与模型工作室",
-          "title" : "MS Paint 3D"
+        "zh_cn": {
+          "description": "直接在交互式 3D Minecraft 角色模型上绘制皮肤，支持自由旋转缩放、贴纸与一键应用到启动器。",
+          "summary": "Minecraft 3D 皮肤与模型工作室",
+          "title": "MS Paint 3D"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "2026.1.0"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "2026.1.0"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "JellySquid \/ MetroTP",
-      "channel" : "all",
-      "description" : "Максимальный FPS и плавный рендер чанков для Java 1.21+. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 94200,
-      "featured" : true,
-      "fileName" : "mod-sodium-metro-0.6.5-tp.zip",
-      "iconRelPath" : "assets\/win10_xbox.png",
-      "iconURL" : "",
-      "id" : "mod-sodium-metro",
-      "kind" : "mod",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/mod-sodium-metro-0.6.5-tp.zip",
-      "payloadURL" : "",
-      "rating" : 4.9,
-      "reviewCount" : 1940,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "JellySquid / MetroTP",
+      "channel": "all",
+      "description": "Максимальный FPS и плавный рендер чанков для Java 1.21+. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 94200,
+      "featured": true,
+      "fileName": "mod-sodium-metro-0.6.5-tp.zip",
+      "iconRelPath": "assets/win10_xbox.png",
+      "iconURL": "",
+      "id": "mod-sodium-metro",
+      "kind": "mod",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/mod-sodium-metro-0.6.5-tp.zip",
+      "payloadURL": "",
+      "rating": 4.9,
+      "reviewCount": 1940,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "mod-sodium-metro-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "mod-sodium-metro-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "mod-sodium-metro-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "mod-sodium-metro-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win10_weather_hero.jpg"
+      "screenshotRelPaths": [
+        "assets/win10_weather_hero.jpg"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "be01bb7d467ebb5f0a70f24fab38efe475fc4b30962058e3f094f458a0eeb301",
-      "sizeBytes" : 132,
-      "summary" : "Максимальный FPS и плавный рендер чанков для Java 1.21+",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "be01bb7d467ebb5f0a70f24fab38efe475fc4b30962058e3f094f458a0eeb301",
+      "sizeBytes": 132,
+      "summary": "Максимальный FPS и плавный рендер чанков для Java 1.21+",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Sodium Extreme FPS",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+      "title": "Sodium Extreme FPS",
+      "translations": {
+        "ar_sa": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "be_by" : {
-          "description" : "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Максимальный FPS и плавный рендер чанков для Java 1.21+",
-          "title" : "Sodium Extreme FPS"
+        "be_by": {
+          "description": "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Максимальный FPS и плавный рендер чанков для Java 1.21+",
+          "title": "Sodium Extreme FPS"
         },
-        "bg_bg" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "bg_bg": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "cs_cz" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "cs_cz": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "da_dk" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "da_dk": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "de_de" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "de_de": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "el_gr" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "el_gr": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "en_us" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "en_us": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "es_es" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "es_es": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "et_ee" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "et_ee": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "fi_fi" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "fi_fi": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "fr_fr" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "fr_fr": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "hr_hr" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "hr_hr": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "hu_hu" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "hu_hu": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "it_it" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "it_it": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "ja_jp" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "ja_jp": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "kk_kz" : {
-          "description" : "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Максимальный FPS и плавный рендер чанков для Java 1.21+",
-          "title" : "Sodium Extreme FPS"
+        "kk_kz": {
+          "description": "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Максимальный FPS и плавный рендер чанков для Java 1.21+",
+          "title": "Sodium Extreme FPS"
         },
-        "ko_kr" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "ko_kr": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "lt_lt" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "lt_lt": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "lv_lv" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "lv_lv": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "nl_nl" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "nl_nl": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "no_no" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "no_no": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "pl_pl" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "pl_pl": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "pt_br" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "pt_br": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "ro_ro" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "ro_ro": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "ru_ru" : {
-          "description" : "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Максимальный FPS и плавный рендер чанков для Java 1.21+",
-          "title" : "Sodium Extreme FPS"
+        "ru_ru": {
+          "description": "Максимальный FPS и плавный рендер чанков для Java 1.21+. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Максимальный FPS и плавный рендер чанков для Java 1.21+",
+          "title": "Sodium Extreme FPS"
         },
-        "sk_sk" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "sk_sk": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "sr_sp" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "sr_sp": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "sv_se" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "sv_se": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "tr_tr" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "tr_tr": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         },
-        "uk_ua" : {
-          "description" : "Максимальный FPS и плавный рендер чанков для Java 1.21+. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Максимальный FPS и плавный рендер чанков для Java 1.21+",
-          "title" : "Sodium Extreme FPS"
+        "uk_ua": {
+          "description": "Максимальный FPS и плавный рендер чанков для Java 1.21+. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Максимальный FPS и плавный рендер чанков для Java 1.21+",
+          "title": "Sodium Extreme FPS"
         },
-        "zh_cn" : {
-          "description" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
-          "title" : "Sodium Extreme FPS"
+        "zh_cn": {
+          "description": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Modern OpenGL rendering engine boosting Minecraft FPS up to 5x.",
+          "title": "Sodium Extreme FPS"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "0.6.5-tp"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "0.6.5-tp"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "X0nk \/ Visual Studio",
-      "channel" : "all",
-      "description" : "Объёмные облака, реальные тени и рассветы без лагов. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 67300,
-      "featured" : true,
-      "fileName" : "shader-bliss-win10-2.1.0.zip",
-      "iconRelPath" : "assets\/win10_spartan.png",
-      "iconURL" : "",
-      "id" : "shader-bliss-win10",
-      "kind" : "shader",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/shader-bliss-win10-2.1.0.zip",
-      "payloadURL" : "",
-      "rating" : 4.8,
-      "reviewCount" : 1210,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "X0nk / Visual Studio",
+      "channel": "all",
+      "description": "Объёмные облака, реальные тени и рассветы без лагов. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 67300,
+      "featured": true,
+      "fileName": "shader-bliss-win10-2.1.0.zip",
+      "iconRelPath": "assets/win10_spartan.png",
+      "iconURL": "",
+      "id": "shader-bliss-win10",
+      "kind": "shader",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/shader-bliss-win10-2.1.0.zip",
+      "payloadURL": "",
+      "rating": 4.8,
+      "reviewCount": 1210,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "shader-bliss-win10-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "shader-bliss-win10-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "shader-bliss-win10-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "shader-bliss-win10-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win81_wallpaper.jpg"
+      "screenshotRelPaths": [
+        "assets/win81_wallpaper.jpg"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "350bed078b7380138e5c8a80c1dbb9ea6a8118b3de589b02f75e85ab7d169453",
-      "sizeBytes" : 138,
-      "summary" : "Объёмные облака, реальные тени и рассветы без лагов",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "350bed078b7380138e5c8a80c1dbb9ea6a8118b3de589b02f75e85ab7d169453",
+      "sizeBytes": 138,
+      "summary": "Объёмные облака, реальные тени и рассветы без лагов",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Bliss Atmospheric Shaders",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+      "title": "Bliss Atmospheric Shaders",
+      "translations": {
+        "ar_sa": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "be_by" : {
-          "description" : "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Объёмные облака, реальные тени и рассветы без лагов",
-          "title" : "Bliss Atmospheric Shaders"
+        "be_by": {
+          "description": "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Объёмные облака, реальные тени и рассветы без лагов",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "bg_bg" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "bg_bg": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "cs_cz" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "cs_cz": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "da_dk" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "da_dk": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "de_de" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "de_de": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "el_gr" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "el_gr": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "en_us" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "en_us": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "es_es" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "es_es": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "et_ee" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "et_ee": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "fi_fi" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "fi_fi": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "fr_fr" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "fr_fr": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "hr_hr" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "hr_hr": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "hu_hu" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "hu_hu": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "it_it" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "it_it": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "ja_jp" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "ja_jp": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "kk_kz" : {
-          "description" : "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Объёмные облака, реальные тени и рассветы без лагов",
-          "title" : "Bliss Atmospheric Shaders"
+        "kk_kz": {
+          "description": "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Объёмные облака, реальные тени и рассветы без лагов",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "ko_kr" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "ko_kr": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "lt_lt" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "lt_lt": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "lv_lv" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "lv_lv": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "nl_nl" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "nl_nl": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "no_no" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "no_no": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "pl_pl" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "pl_pl": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "pt_br" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "pt_br": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "ro_ro" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "ro_ro": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "ru_ru" : {
-          "description" : "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Объёмные облака, реальные тени и рассветы без лагов",
-          "title" : "Bliss Atmospheric Shaders"
+        "ru_ru": {
+          "description": "Объёмные облака, реальные тени и рассветы без лагов. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Объёмные облака, реальные тени и рассветы без лагов",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "sk_sk" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "sk_sk": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "sr_sp" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "sr_sp": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "sv_se" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "sv_se": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "tr_tr" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "tr_tr": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "uk_ua" : {
-          "description" : "Объёмные облака, реальные тени и рассветы без лагов. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Объёмные облака, реальные тени и рассветы без лагов",
-          "title" : "Bliss Atmospheric Shaders"
+        "uk_ua": {
+          "description": "Объёмные облака, реальные тени и рассветы без лагов. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Объёмные облака, реальные тени и рассветы без лагов",
+          "title": "Bliss Atmospheric Shaders"
         },
-        "zh_cn" : {
-          "description" : "Volumetric skies, soft reflections and balanced frame times. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Volumetric skies, soft reflections and balanced frame times.",
-          "title" : "Bliss Atmospheric Shaders"
+        "zh_cn": {
+          "description": "Volumetric skies, soft reflections and balanced frame times. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Volumetric skies, soft reflections and balanced frame times.",
+          "title": "Bliss Atmospheric Shaders"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "2.1.0"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "2.1.0"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "FabricMC",
-      "channel" : "all",
-      "description" : "Базовая библиотека для всех современных модов Fabric. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 210500,
-      "featured" : false,
-      "fileName" : "mod-fabric-api-0.114.0.zip",
-      "iconRelPath" : "assets\/win10_defender.png",
-      "iconURL" : "",
-      "id" : "mod-fabric-api",
-      "kind" : "mod",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/mod-fabric-api-0.114.0.zip",
-      "payloadURL" : "",
-      "rating" : 4.9,
-      "reviewCount" : 3120,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "FabricMC",
+      "channel": "all",
+      "description": "Базовая библиотека для всех современных модов Fabric. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 210500,
+      "featured": false,
+      "fileName": "mod-fabric-api-0.114.0.zip",
+      "iconRelPath": "assets/win10_defender.png",
+      "iconURL": "",
+      "id": "mod-fabric-api",
+      "kind": "mod",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/mod-fabric-api-0.114.0.zip",
+      "payloadURL": "",
+      "rating": 4.9,
+      "reviewCount": 3120,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "mod-fabric-api-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "mod-fabric-api-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "mod-fabric-api-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "mod-fabric-api-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win10_paint3d_splash.png"
+      "screenshotRelPaths": [
+        "assets/win10_paint3d_splash.png"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "00036c06de61288e0ee4c1643a20b5dc5638378038464d4d9ee5dc0083148fcf",
-      "sizeBytes" : 119,
-      "summary" : "Базовая библиотека для всех современных модов Fabric",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "00036c06de61288e0ee4c1643a20b5dc5638378038464d4d9ee5dc0083148fcf",
+      "sizeBytes": 119,
+      "summary": "Базовая библиотека для всех современных модов Fabric",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Fabric API Essential",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+      "title": "Fabric API Essential",
+      "translations": {
+        "ar_sa": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "be_by" : {
-          "description" : "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Базовая библиотека для всех современных модов Fabric",
-          "title" : "Fabric API Essential"
+        "be_by": {
+          "description": "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Базовая библиотека для всех современных модов Fabric",
+          "title": "Fabric API Essential"
         },
-        "bg_bg" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "bg_bg": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "cs_cz" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "cs_cz": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "da_dk" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "da_dk": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "de_de" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "de_de": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "el_gr" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "el_gr": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "en_us" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "en_us": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "es_es" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "es_es": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "et_ee" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "et_ee": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "fi_fi" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "fi_fi": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "fr_fr" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "fr_fr": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "hr_hr" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "hr_hr": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "hu_hu" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "hu_hu": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "it_it" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "it_it": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "ja_jp" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "ja_jp": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "kk_kz" : {
-          "description" : "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Базовая библиотека для всех современных модов Fabric",
-          "title" : "Fabric API Essential"
+        "kk_kz": {
+          "description": "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Базовая библиотека для всех современных модов Fabric",
+          "title": "Fabric API Essential"
         },
-        "ko_kr" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "ko_kr": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "lt_lt" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "lt_lt": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "lv_lv" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "lv_lv": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "nl_nl" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "nl_nl": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "no_no" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "no_no": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "pl_pl" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "pl_pl": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "pt_br" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "pt_br": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "ro_ro" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "ro_ro": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "ru_ru" : {
-          "description" : "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Базовая библиотека для всех современных модов Fabric",
-          "title" : "Fabric API Essential"
+        "ru_ru": {
+          "description": "Базовая библиотека для всех современных модов Fabric. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Базовая библиотека для всех современных модов Fabric",
+          "title": "Fabric API Essential"
         },
-        "sk_sk" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "sk_sk": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "sr_sp" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "sr_sp": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "sv_se" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "sv_se": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "tr_tr" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "tr_tr": {
+          "description": "Core API hooks & networking layer required by Fabric mods. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         },
-        "uk_ua" : {
-          "description" : "Базовая библиотека для всех современных модов Fabric. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Базовая библиотека для всех современных модов Fabric",
-          "title" : "Fabric API Essential"
+        "uk_ua": {
+          "description": "Базовая библиотека для всех современных модов Fabric. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Базовая библиотека для всех современных модов Fabric",
+          "title": "Fabric API Essential"
         },
-        "zh_cn" : {
-          "description" : "Core API hooks & networking layer required by Fabric mods. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Core API hooks & networking layer required by Fabric mods.",
-          "title" : "Fabric API Essential"
+        "zh_cn": {
+          "description": "Core API hooks & networking layer required by Fabric mods. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Core API hooks & networking layer required by Fabric mods.",
+          "title": "Fabric API Essential"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "0.114.0"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "0.114.0"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "Faithful Team",
-      "channel" : "all",
-      "description" : "Классические текстуры Minecraft в удвоенной чёткости 32x. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 51400,
-      "featured" : false,
-      "fileName" : "pack-faithful-classic-32x-R12.zip",
-      "iconRelPath" : "assets\/win10_music.png",
-      "iconURL" : "",
-      "id" : "pack-faithful-classic",
-      "kind" : "resourcepack",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/pack-faithful-classic-32x-R12.zip",
-      "payloadURL" : "",
-      "rating" : 4.7,
-      "reviewCount" : 980,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "Faithful Team",
+      "channel": "all",
+      "description": "Классические текстуры Minecraft в удвоенной чёткости 32x. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 51400,
+      "featured": false,
+      "fileName": "pack-faithful-classic-32x-R12.zip",
+      "iconRelPath": "assets/win10_music.png",
+      "iconURL": "",
+      "id": "pack-faithful-classic",
+      "kind": "resourcepack",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/pack-faithful-classic-32x-R12.zip",
+      "payloadURL": "",
+      "rating": 4.7,
+      "reviewCount": 980,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "pack-faithful-classic-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "pack-faithful-classic-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "pack-faithful-classic-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "pack-faithful-classic-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win10_weather_hero.jpg"
+      "screenshotRelPaths": [
+        "assets/win10_weather_hero.jpg"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "2fb089091cdebd596de40b3b8277333959a5057640e1758b980932348a007836",
-      "sizeBytes" : 126,
-      "summary" : "Классические текстуры Minecraft в удвоенной чёткости 32x",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "2fb089091cdebd596de40b3b8277333959a5057640e1758b980932348a007836",
+      "sizeBytes": 126,
+      "summary": "Классические текстуры Minecraft в удвоенной чёткости 32x",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Faithful 32x HD",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+      "title": "Faithful 32x HD",
+      "translations": {
+        "ar_sa": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "be_by" : {
-          "description" : "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Классические текстуры Minecraft в удвоенной чёткости 32x",
-          "title" : "Faithful 32x HD"
+        "be_by": {
+          "description": "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Классические текстуры Minecraft в удвоенной чёткости 32x",
+          "title": "Faithful 32x HD"
         },
-        "bg_bg" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "bg_bg": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "cs_cz" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "cs_cz": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "da_dk" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "da_dk": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "de_de" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "de_de": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "el_gr" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "el_gr": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "en_us" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "en_us": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "es_es" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "es_es": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "et_ee" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "et_ee": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "fi_fi" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "fi_fi": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "fr_fr" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "fr_fr": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "hr_hr" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "hr_hr": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "hu_hu" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "hu_hu": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "it_it" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "it_it": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "ja_jp" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "ja_jp": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "kk_kz" : {
-          "description" : "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Классические текстуры Minecraft в удвоенной чёткости 32x",
-          "title" : "Faithful 32x HD"
+        "kk_kz": {
+          "description": "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Классические текстуры Minecraft в удвоенной чёткости 32x",
+          "title": "Faithful 32x HD"
         },
-        "ko_kr" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "ko_kr": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "lt_lt" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "lt_lt": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "lv_lv" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "lv_lv": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "nl_nl" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "nl_nl": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "no_no" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "no_no": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "pl_pl" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "pl_pl": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "pt_br" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "pt_br": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "ro_ro" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "ro_ro": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "ru_ru" : {
-          "description" : "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Классические текстуры Minecraft в удвоенной чёткости 32x",
-          "title" : "Faithful 32x HD"
+        "ru_ru": {
+          "description": "Классические текстуры Minecraft в удвоенной чёткости 32x. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Классические текстуры Minecraft в удвоенной чёткости 32x",
+          "title": "Faithful 32x HD"
         },
-        "sk_sk" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "sk_sk": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "sr_sp" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "sr_sp": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "sv_se" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "sv_se": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "tr_tr" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "tr_tr": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         },
-        "uk_ua" : {
-          "description" : "Классические текстуры Minecraft в удвоенной чёткости 32x. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Классические текстуры Minecraft в удвоенной чёткости 32x",
-          "title" : "Faithful 32x HD"
+        "uk_ua": {
+          "description": "Классические текстуры Minecraft в удвоенной чёткости 32x. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Классические текстуры Minecraft в удвоенной чёткости 32x",
+          "title": "Faithful 32x HD"
         },
-        "zh_cn" : {
-          "description" : "Crisp 32x high-resolution textures true to Vanilla art. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Crisp 32x high-resolution textures true to Vanilla art.",
-          "title" : "Faithful 32x HD"
+        "zh_cn": {
+          "description": "Crisp 32x high-resolution textures true to Vanilla art. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Crisp 32x high-resolution textures true to Vanilla art.",
+          "title": "Faithful 32x HD"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "32x-R12"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "32x-R12"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "Metro Architects",
-      "channel" : "all",
-      "description" : "Масштабный мир с парящими островами и редстоун-метро. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 22900,
-      "featured" : false,
-      "fileName" : "world-skylands-tp-1.21-v4.zip",
-      "iconRelPath" : "assets\/win10_maps.png",
-      "iconURL" : "",
-      "id" : "world-skylands-tp",
-      "kind" : "world",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/world-skylands-tp-1.21-v4.zip",
-      "payloadURL" : "",
-      "rating" : 4.8,
-      "reviewCount" : 540,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "Metro Architects",
+      "channel": "all",
+      "description": "Масштабный мир с парящими островами и редстоун-метро. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 22900,
+      "featured": false,
+      "fileName": "world-skylands-tp-1.21-v4.zip",
+      "iconRelPath": "assets/win10_maps.png",
+      "iconURL": "",
+      "id": "world-skylands-tp",
+      "kind": "world",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/world-skylands-tp-1.21-v4.zip",
+      "payloadURL": "",
+      "rating": 4.8,
+      "reviewCount": 540,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "world-skylands-tp-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "world-skylands-tp-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "world-skylands-tp-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "world-skylands-tp-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win81_wallpaper.jpg"
+      "screenshotRelPaths": [
+        "assets/win81_wallpaper.jpg"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "3c6543d3c2d4d841a968c4c1865e6a2b5f6a018f585d818c386e003bd7b3d6a0",
-      "sizeBytes" : 133,
-      "summary" : "Масштабный мир с парящими островами и редстоун-метро",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "3c6543d3c2d4d841a968c4c1865e6a2b5f6a018f585d818c386e003bd7b3d6a0",
+      "sizeBytes": 133,
+      "summary": "Масштабный мир с парящими островами и редстоун-метро",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Skylands Technical City",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+      "title": "Skylands Technical City",
+      "translations": {
+        "ar_sa": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "be_by" : {
-          "description" : "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Масштабный мир с парящими островами и редстоун-метро",
-          "title" : "Skylands Technical City"
+        "be_by": {
+          "description": "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Масштабный мир с парящими островами и редстоун-метро",
+          "title": "Skylands Technical City"
         },
-        "bg_bg" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "bg_bg": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "cs_cz" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "cs_cz": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "da_dk" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "da_dk": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "de_de" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "de_de": {
+          "description": "Explore floating islands connected by redstone rail networks. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "el_gr" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "el_gr": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "en_us" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "en_us": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "es_es" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "es_es": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "et_ee" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "et_ee": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "fi_fi" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "fi_fi": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "fr_fr" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "fr_fr": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "hr_hr" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "hr_hr": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "hu_hu" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "hu_hu": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "it_it" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "it_it": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "ja_jp" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "ja_jp": {
+          "description": "Explore floating islands connected by redstone rail networks. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "kk_kz" : {
-          "description" : "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Масштабный мир с парящими островами и редстоун-метро",
-          "title" : "Skylands Technical City"
+        "kk_kz": {
+          "description": "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Масштабный мир с парящими островами и редстоун-метро",
+          "title": "Skylands Technical City"
         },
-        "ko_kr" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "ko_kr": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "lt_lt" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "lt_lt": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "lv_lv" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "lv_lv": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "nl_nl" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "nl_nl": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "no_no" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "no_no": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "pl_pl" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "pl_pl": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "pt_br" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "pt_br": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "ro_ro" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "ro_ro": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "ru_ru" : {
-          "description" : "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Масштабный мир с парящими островами и редстоун-метро",
-          "title" : "Skylands Technical City"
+        "ru_ru": {
+          "description": "Масштабный мир с парящими островами и редстоун-метро. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Масштабный мир с парящими островами и редстоун-метро",
+          "title": "Skylands Technical City"
         },
-        "sk_sk" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "sk_sk": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "sr_sp" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "sr_sp": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "sv_se" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "sv_se": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "tr_tr" : {
-          "description" : "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "tr_tr": {
+          "description": "Explore floating islands connected by redstone rail networks. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         },
-        "uk_ua" : {
-          "description" : "Масштабный мир с парящими островами и редстоун-метро. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Масштабный мир с парящими островами и редстоун-метро",
-          "title" : "Skylands Technical City"
+        "uk_ua": {
+          "description": "Масштабный мир с парящими островами и редстоун-метро. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Масштабный мир с парящими островами и редстоун-метро",
+          "title": "Skylands Technical City"
         },
-        "zh_cn" : {
-          "description" : "Explore floating islands connected by redstone rail networks. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Explore floating islands connected by redstone rail networks.",
-          "title" : "Skylands Technical City"
+        "zh_cn": {
+          "description": "Explore floating islands connected by redstone rail networks. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Explore floating islands connected by redstone rail networks.",
+          "title": "Skylands Technical City"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "1.21-v4"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "1.21-v4"
     },
     {
-      "accentHex" : "#0078D7",
-      "author" : "Metro Server Hub",
-      "channel" : "server",
-      "description" : "Готовая сборка плагинов выживания + античит + голосовой чат. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
-      "downloadsCount" : 38100,
-      "featured" : true,
-      "fileName" : "srv-paper-smp-pack-4.2.0.zip",
-      "iconRelPath" : "assets\/win10_defender.png",
-      "iconURL" : "",
-      "id" : "srv-paper-smp-pack",
-      "kind" : "server_pack",
-      "minLauncherEra" : "reader_v1",
-      "payloadRelPath" : "packages\/srv-paper-smp-pack-4.2.0.zip",
-      "payloadURL" : "",
-      "rating" : 4.9,
-      "reviewCount" : 760,
-      "reviews" : [
+      "accentHex": "#0078D7",
+      "author": "Metro Server Hub",
+      "channel": "server",
+      "description": "Готовая сборка плагинов выживания + античит + голосовой чат. Распространяется напрямую через собственный репозиторий Microsoft Store Technical Preview и глобальную сеть Metro Hub (работает в любой точке мира).",
+      "downloadsCount": 38100,
+      "featured": true,
+      "fileName": "srv-paper-smp-pack-4.2.0.zip",
+      "iconRelPath": "assets/win10_defender.png",
+      "iconURL": "",
+      "id": "srv-paper-smp-pack",
+      "kind": "server_pack",
+      "minLauncherEra": "reader_v1",
+      "payloadRelPath": "packages/srv-paper-smp-pack-4.2.0.zip",
+      "payloadURL": "",
+      "rating": 4.9,
+      "reviewCount": 760,
+      "reviews": [
         {
-          "author" : "Tester_UA",
-          "body" : "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
-          "dateISO" : "2026-12-13",
-          "id" : "srv-paper-smp-pack-r1",
-          "platformTag" : "Windows 10 Beta",
-          "rating" : 5,
-          "title" : "Мгновенная загрузка из Магазина"
+          "author": "Tester_UA",
+          "body": "Скачалось моментально без сторонних сайтов, описание полностью на моём языке.",
+          "dateISO": "2026-12-13",
+          "id": "srv-paper-smp-pack-r1",
+          "platformTag": "Windows 10 Beta",
+          "rating": 5,
+          "title": "Мгновенная загрузка из Магазина"
         },
         {
-          "author" : "Kai_CN",
-          "body" : "Downloaded directly through Metro Hub mirror with zero connection issues.",
-          "dateISO" : "2026-12-14",
-          "id" : "srv-paper-smp-pack-r2",
-          "platformTag" : "Global CDN",
-          "rating" : 5,
-          "title" : "Works without VPN"
+          "author": "Kai_CN",
+          "body": "Downloaded directly through Metro Hub mirror with zero connection issues.",
+          "dateISO": "2026-12-14",
+          "id": "srv-paper-smp-pack-r2",
+          "platformTag": "Global CDN",
+          "rating": 5,
+          "title": "Works without VPN"
         }
       ],
-      "screenshotRelPaths" : [
-        "assets\/win10_weather_hero.jpg"
+      "screenshotRelPaths": [
+        "assets/win10_weather_hero.jpg"
       ],
-      "screenshotURLs" : [
-
-      ],
-      "sha256" : "f57c7fa3eff2b62ed2f51946f31f5f2bc0cda6e51eb61c65ddf9dc4c314d081f",
-      "sizeBytes" : 127,
-      "summary" : "Готовая сборка плагинов выживания + античит + голосовой чат",
-      "supportedGameVersions" : [
+      "screenshotURLs": [],
+      "sha256": "f57c7fa3eff2b62ed2f51946f31f5f2bc0cda6e51eb61c65ddf9dc4c314d081f",
+      "sizeBytes": 127,
+      "summary": "Готовая сборка плагинов выживания + античит + голосовой чат",
+      "supportedGameVersions": [
         "1.21.4",
         "1.21.1",
         "1.20.4",
         "1.20.1"
       ],
-      "title" : "Paper SMP Pro Pack",
-      "translations" : {
-        "ar_sa" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+      "title": "Paper SMP Pro Pack",
+      "translations": {
+        "ar_sa": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "be_by" : {
-          "description" : "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Готовая сборка плагинов выживания + античит + голосовой чат",
-          "title" : "Paper SMP Pro Pack"
+        "be_by": {
+          "description": "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Готовая сборка плагинов выживания + античит + голосовой чат",
+          "title": "Paper SMP Pro Pack"
         },
-        "bg_bg" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "bg_bg": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "cs_cz" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "cs_cz": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "da_dk" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "da_dk": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "de_de" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Direkt über Microsoft Store Technical Preview bereitgestellt.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "de_de": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Direkt über Microsoft Store Technical Preview bereitgestellt.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "el_gr" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "el_gr": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "en_us" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "en_us": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "es_es" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "es_es": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "et_ee" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "et_ee": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "fi_fi" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "fi_fi": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "fr_fr" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "fr_fr": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "hr_hr" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "hr_hr": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "hu_hu" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "hu_hu": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "it_it" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "it_it": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "ja_jp" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Microsoft Store Technical Preview 経由で配信。",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "ja_jp": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Microsoft Store Technical Preview 経由で配信。",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "kk_kz" : {
-          "description" : "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Готовая сборка плагинов выживания + античит + голосовой чат",
-          "title" : "Paper SMP Pro Pack"
+        "kk_kz": {
+          "description": "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Готовая сборка плагинов выживания + античит + голосовой чат",
+          "title": "Paper SMP Pro Pack"
         },
-        "ko_kr" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "ko_kr": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "lt_lt" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "lt_lt": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "lv_lv" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "lv_lv": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "nl_nl" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "nl_nl": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "no_no" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "no_no": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "pl_pl" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "pl_pl": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "pt_br" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "pt_br": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "ro_ro" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "ro_ro": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "ru_ru" : {
-          "description" : "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
-          "summary" : "Готовая сборка плагинов выживания + античит + голосовой чат",
-          "title" : "Paper SMP Pro Pack"
+        "ru_ru": {
+          "description": "Готовая сборка плагинов выживания + античит + голосовой чат. Публикуется напрямую из Microsoft Store Technical Preview с поддержкой 32 языков.",
+          "summary": "Готовая сборка плагинов выживания + античит + голосовой чат",
+          "title": "Paper SMP Pro Pack"
         },
-        "sk_sk" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "sk_sk": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "sr_sp" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "sr_sp": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "sv_se" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "sv_se": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "tr_tr" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "tr_tr": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. Published directly through Microsoft Store Technical Preview & Global Metro Hub.",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         },
-        "uk_ua" : {
-          "description" : "Готовая сборка плагинов выживания + античит + голосовой чат. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
-          "summary" : "Готовая сборка плагинов выживания + античит + голосовой чат",
-          "title" : "Paper SMP Pro Pack"
+        "uk_ua": {
+          "description": "Готовая сборка плагинов выживания + античит + голосовой чат. Пряме розповсюдження через Microsoft Store Technical Preview та глобальний Metro Hub.",
+          "summary": "Готовая сборка плагинов выживания + античит + голосовой чат",
+          "title": "Paper SMP Pro Pack"
         },
-        "zh_cn" : {
-          "description" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
-          "summary" : "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
-          "title" : "Paper SMP Pro Pack"
+        "zh_cn": {
+          "description": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray. 通过 Microsoft Store Technical Preview 与全球 Metro Hub 分发。",
+          "summary": "Complete Paper 1.21.4 SMP server bundle with voice & anti-xray.",
+          "title": "Paper SMP Pro Pack"
         }
       },
-      "updatedAt" : "2026-12-14T13:19:35Z",
-      "version" : "4.2.0"
+      "updatedAt": "2026-12-14T13:19:35Z",
+      "version": "4.2.0"
     }
   ],
-  "tunnelURL" : "https:\/\/rpg-stephanie-watts-bills.trycloudflare.com"
+  "tunnelURL": "https://rpg-stephanie-watts-bills.trycloudflare.com"
 }
