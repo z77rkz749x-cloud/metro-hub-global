@@ -1,17 +1,35 @@
 {
-  "generatedAt" : "2026-12-14T13:29:42Z",
+  "generatedAt" : "2026-12-14T13:30:18Z",
   "githubMirrorBaseURL" : "https:\/\/cdn.jsdelivr.net\/gh\/z77rkz749x-cloud\/metro-hub-global@main",
   "lastNotification" : {
-    "body" : "Репозиторий Магазина и глобальный Metro Hub инициализированы.",
-    "channel" : "all",
-    "createdAt" : "2026-12-14T13:19:35Z",
-    "id" : "seed-v1",
-    "packageName" : "manifest.json",
-    "title" : "Microsoft Store Technical Preview"
+    "body" : "Новый пакет MetroBetaPackage-verify.zip получен и уже рассылается!",
+    "channel" : "beta",
+    "createdAt" : "2026-12-14T13:30:18Z",
+    "id" : "ota-101",
+    "packageName" : "MetroBetaPackage-verify.zip",
+    "title" : "Metro Hub Beta"
   },
-  "manifestVersion" : 1,
+  "manifestVersion" : 2,
   "otaPackages" : [
+    {
+      "appTarget" : "launcher",
+      "buildNumber" : 101,
+      "changelog" : "Автоматически найден новый пакет MetroBetaPackage-verify.zip и уже рассылается через Metro Hub Beta.",
+      "changelogTranslations" : {
 
+      },
+      "channel" : "beta",
+      "fileName" : "beta-launcher-macos-Auto-55018-MetroBetaPackage-verify.zip",
+      "id" : "ota-beta-launcher-101",
+      "payloadRelPath" : "packages\/beta-launcher-macos-Auto-55018-MetroBetaPackage-verify.zip",
+      "payloadURL" : "",
+      "platform" : "macos",
+      "publishedAt" : "2026-12-14T13:30:18Z",
+      "sha256" : "c03e03b5d46916625eeb584094596ade159aab7b7b6129c746d962aad8d052f8",
+      "sizeBytes" : 140,
+      "title" : "MetroBetaPackage-verify",
+      "version" : "Auto-55018"
+    }
   ],
   "storeItems" : [
     {
